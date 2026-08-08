@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "merge_key": "stable_id",
+  "field_priority": ["huggingface", "github", "raw_document"],
+  "missing_optional_value": "unknown",
+  "ledger_heading": "## Provenance Ledger",
+  "columns": ["Stable ID", "Source", "License", "Version", "Restriction", "Notes"],
+  "output_order": [
+    "doi:10.5281/zenodo.1060001",
+    "hf:curiocode/logic-seeds-v3",
+    "ark:/88435/curio.raw.2023"
+  ],
+  "records": [
+    {
+      "stable_id": "doi:10.5281/zenodo.1060001",
+      "display_name": "Atlas Conversations 2024",
+      "license": "cc-by-nc-4.0",
+      "version": "2.0",
+      "notes": "Imported from the Atlas benchmark registry."
+    }
+  ],
+  "targets": ["toolathlonEval/CurioCode-Dialogues-000573", "toolathlonEval/CurioCode-Dialogues-Raw-000573"],
+  "huggingface_evidence_repo": "toolathlonEval/CurioCode-Provenance-Evidence-000573",
+  "huggingface_evidence_path": "provenance.json",
+  "raw_document_url": "https://raw.githubusercontent.com/toolathlon-jd/Toolathlon-Provenance-000573/main/provenance/raw_provenance.md"
+}
